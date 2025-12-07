@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="6)Find Closest"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-03 12:09:48 AM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDM7MTI6MDM6NDAgQU07MjI2Mw=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDM7MTI6MDk6NDggQU07MTsyMzg1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, m, lower, upper, ans" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <input variable="m"/>
+            <assign variable="lower" expression="n - (n % m)"/>
+            <if expression="m &gt; 0">
+                <then>
+                    <assign variable="upper" expression="lower + m"/>
+                </then>
+                <else>
+                    <assign variable="upper" expression="lower - m"/>
+                </else>
+            </if>
+            <if expression="abs(n - lower) &gt; abs(n - upper)">
+                <then>
+                    <assign variable="ans" expression="upper"/>
+                </then>
+                <else>
+                    <if expression="abs(n - lower) &lt; abs(n - upper)">
+                        <then>
+                            <assign variable="ans" expression="lower"/>
+                        </then>
+                        <else>
+                            <if expression="abs(lower) &gt;= abs(upper)">
+                                <then>
+                                    <assign variable="ans" expression="lower"/>
+                                </then>
+                                <else>
+                                    <assign variable="ans" expression="upper"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="ans" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

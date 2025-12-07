@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="g4g mesele 4"/>
+        <attribute name="authors" value="isgen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 10:47:05 &#214;S"/>
+        <attribute name="created" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDozOTo0MyDDllM7MjMxMA=="/>
+        <attribute name="edited" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDo0NzowNSDDllM7MTsyNDE1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <assign variable="b" expression="0"/>
+            <for variable="c" start="1" end="a" direction="inc" step="1">
+                <assign variable="b" expression="b+c^2"/>
+            </for>
+            <output expression="b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

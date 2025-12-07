@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="g4g mesele 1"/>
+        <attribute name="authors" value="isgen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 10:31:06 &#214;S"/>
+        <attribute name="created" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDoyOTozNiDDllM7MjMxMQ=="/>
+        <attribute name="edited" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDozMTowNiDDllM7MTsyNDA5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <if expression="n%2=0">
+                <then>
+                    <output expression="&quot;even&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;odd&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

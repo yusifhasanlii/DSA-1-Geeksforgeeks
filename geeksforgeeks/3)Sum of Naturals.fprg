@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="g4g 1"/>
+        <attribute name="authors" value="isgen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 10:28:12 &#214;S"/>
+        <attribute name="created" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDoyMDowNiDDllM7MjI5OQ=="/>
+        <attribute name="edited" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDoyODoxMiDDllM7MjsyNDEz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <for variable="c" start="1" end="10" direction="inc" step="1">
+                <assign variable="a" expression="n*c"/>
+                <output expression="a" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

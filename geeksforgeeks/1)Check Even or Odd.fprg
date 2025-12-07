@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="g4g mesel 3"/>
+        <attribute name="authors" value="isgen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 10:39:42 &#214;S"/>
+        <attribute name="created" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDozMTozMiDDllM7MjMwMA=="/>
+        <attribute name="edited" value="aXNnZW47RkFURUg7MjAyNS0xMC0wMjsxMDozOTo0MiDDllM7MTsyNDE3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="s" type="Integer" array="False" size=""/>
+            <declare name="cem" type="Integer" array="False" size=""/>
+            <assign variable="cem" expression="0"/>
+            <input variable="a"/>
+            <for variable="s" start="1" end="a" direction="inc" step="1">
+                <assign variable="cem" expression="cem+s"/>
+            </for>
+            <output expression="cem" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

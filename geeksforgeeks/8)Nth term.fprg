@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="8)Nth term"/>
+        <attribute name="authors" value="hesen"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-03 12:20:06 AM"/>
+        <attribute name="created" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDM7MTI6MTc6MTAgQU07MjI2NQ=="/>
+        <attribute name="edited" value="aGVzZW47WVVTS0FTOzIwMjUtMTAtMDM7MTI6MjA6MDYgQU07MTsyMzcy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, m, z, d, k" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <input variable="m"/>
+            <input variable="z"/>
+            <assign variable="d" expression="m-n"/>
+            <assign variable="k" expression="(z*d)-1"/>
+            <output expression="k" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

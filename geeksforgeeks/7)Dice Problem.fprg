@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="g4g mesele 7"/>
+        <attribute name="authors" value="nzrov"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-03 12:17:46 AM"/>
+        <attribute name="created" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMzsxMjowNjo1MSBBTTsyNDQx"/>
+        <attribute name="edited" value="bnpyb3Y7TkVaRVJPRkg7MjAyNS0xMC0wMzsxMjoxNzo0NiBBTTsxOzI1NTU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, S, Son, m" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="m" expression="n"/>
+            <assign variable="S" expression="0"/>
+            <while expression="7&lt;n">
+                <assign variable="S" expression="S+1"/>
+                <assign variable="n" expression="n-7"/>
+            </while>
+            <assign variable="Son" expression="m-(S*7)"/>
+            <output expression="Son" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
